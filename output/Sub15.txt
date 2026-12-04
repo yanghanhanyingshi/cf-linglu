@@ -3,6 +3,14 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://e4404d90-fdce-4214-a577-325cdba745db@81.12.80.140:4126?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=tun.mitdns.ir#@daredevill_404
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.245.33:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.245.33:22223?encryption=none&security=none&type=tcp#@VPsave
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.245.33:22224?encryption=none&security=none&type=tcp#@VPsave
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.123.107:22224?security=&encryption=none&headerType=none&type=tcp#@Tarkshodeh 🇨🇷
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.8.213:22222?security=none&encryption=none&headerType=none&type=tcp#@leviconfigs🪐-12
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.8.213:22223?security=none&encryption=none&headerType=none&type=tcp#@leviconfigs🪐-13
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.8.213:22224?security=none&encryption=none&headerType=none&type=tcp#@leviconfigs🪐-11
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.236.77:22222?encryption=none&security=none&type=tcp#@V2ray_confiig
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.42.112.100:22224?encryption=none&security=none&type=tcp#@VPsave
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.109.188:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
@@ -495,11 +503,3 @@ vless://f47057d5-120d-4b42-b6d6-30469aef6813@tunell2027.crackerbinam.org:48312?e
 vless://f47c506e-9b4a-41ce-a07c-ef084c16468c@199.232.78.159:80?mode=auto&path=/xhttp&security=none&encryption=none&extra={"xPaddingBytes":"0"}&host=kabotar.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
 vless://f495298f-2bdb-4fd8-9ac9-5dd33d1b482a@185.171.202.106:443?security=reality&encryption=none&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fra2.loozerp.wiki&sid=ff776ff77be48b88#@daredevill_404
 vless://f4ade6db-3c64-4939-9f32-788b87a9392f@185.71.219.128:80?path=/&security=&encryption=none&host=play.google.com&type=ws#@Tarkshodeh 🇨🇷
-vless://f4ade6db-3c64-4939-9f32-788b87a9392f@185.71.219.128:8443?security=reality&encryption=none&pbk=yrKUxdxmj4Z5ECKB70SuqjmmjY7KUOtTL9-uWmKLqDw&headerType=none&fp=chrome&spx=/a7a0095c32ef80b&type=tcp&sni=youtubekids.com&sid=26f54a3aeec766#@Tarkshodeh 🇨🇷
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@77.239.109.24:443?security=reality&encryption=none&pbk=HSJUGn3x8tOGS-8PsKu8xgmakV988XKhDGXolBmbj1M&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=nehor730.gangtype.com&sid=858614add772c0d8#@v2ray313 کانالمون 🍜
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@82.152.141.149:443?security=reality&encryption=none&pbk=UIHULCJ5JuqZHg66twX_GyTtaSE4Zu7XN2VCX4Hc0l0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nexz747.richhoodfoc.com&sid=cf7cd748e03a6be8#♾️𝗝𝗼𝗶𝗻➠🆔️@ATLAS_V2VPN🆓️📶🛰️712🌐🆕
-vless://f4d70ca7-cdf8-4bfe-ac45-c6143a654b20@maincdn.sudonetwork.com:2096?path=/?ed=2560&security=tls&encryption=none&insecure=0&host=mh.sudonetwork.com&fp=chrome&type=ws&allowInsecure=0&sni=mh.sudonetwork.com#TEL;Father_vpn
-vless://f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a@www.tgju.org:443?mode=stream-up&path=/&security=tls&alpn=h3,h2&encryption=none&insecure=0&host=APP-FI-2.85858569.XYZ&fp=chrome&type=xhttp&allowInsecure=0&sni=1Z6i1nhm.85858569.Xyz#@KAFING_2
-vless://f5293312-411f-4b80-9f55-b2eccb7ae683@am255.amin5646.ir:2082?type=xhttp&encryption=none&path=/telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY?ed=2560&host=am290.amin5646.ir&mode=auto&security=none#Telegram : @BinexTiFy 🇩🇪
-vless://f54ce397-4e7e-4e24-b815-7f1891a4b511@slot4.ipoxxo.online:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=github.com&fp=chrome&pbk=nsygKb893m_SuA1BfH55efjT0sQlJQDCwIWGM8krawQ&sid=b5870ad75616c0da&type=tcp&headerType=none#🇩🇪All² | @BigSmoke_Config
-vless://f55e9aba-7b14-4f6f-b59a-d5b3d45c9309@185.192.22.159:8444?encryption=none&security=reality&sni=github.com&pbk=FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0&sid=457fab2ac885dbe0&type=grpc&mode=gun&authority=&serviceName=GunService#𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @AZARBAYJAB1
