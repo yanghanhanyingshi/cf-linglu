@@ -3,6 +3,11 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://ae0dd58e-e222-40bf-84ae-365a97532737@8.35.211.138:2096?encryption=none&flow=&type=ws&path=/item&security=tls&sni=pagescm.freen20.cc.cd#@KAFING_2
+vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:20302?security=none&encryption=none&headerType=none&type=tcp#YFZ 653 @Outline_Vpn
+vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@ICV2RAY
+vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@MigMigVPNSHOP
+vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@v2ray_phoenix
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@vmesskhodam
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@MARAMBASHI 🇷🇺
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#Telegram 👉🏼 @planB_net  • 10
@@ -498,8 +503,3 @@ vless://ca523327-52a2-4249-bab8-54fef58ba899@fbi.gov:80?path=/&security=none&alp
 vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=f98843107912e782&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
 vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#@ConfigV2RayNG
 vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#Channel id: @ConfigV2RayNG 🇸🇬
-vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&type=tcp&packetEncoding=xudp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=b2efed6d157e7bb0&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
-vless://ca74ad0f-c384-4362-96bb-0123b852b346@static.47.247.21.65.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.47.247.21.65.clients.your-server.de#YFZ 540 @Outline_Vpn
-vless://ca89921a-c01d-4a96-961e-fdeb52ed6513@root.configforvpn.fun:443?path=/cdn&security=tls&encryption=none&alpn=h2,http/1.1&host=root.configforvpn.fun&fp=chrome&type=ws&sni=root.configforvpn.fun#@ConfigforVPN
-vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@151.101.2.219:80?path=/&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#TEL;Father_vpn
-vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@speedtest.net:80?path=/&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#❤️‍🔥 کانال تلگرام HiByeVPNN@
