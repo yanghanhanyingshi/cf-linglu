@@ -123,9 +123,9 @@ cfsaas.080112.xyz:443#☆灵鹿优选☆
 | `linglu.yml` | 灵鹿IP | 每 3 小时的 17 分；手动 | `linglu.py` | `linglu-01.txt` ~ `linglu-05.txt`、`Cache.json` |
 | `linglu_sub.yml` | 节点采集 | 每 8 小时的 27 分；push 到 main；手动 | `linglu_sub.py` | `output/` |
 | `update.yml` | 上万IP | 每 12 小时的 37 分；手动 | `main.py` | `all.txt`、`fastest100.txt`、`fastest300.txt` |
-| `麒麟优选-ip.yml` | 麒麟优选-ip | 每 6 小时整点；手动 | `qilin.py` | `qilin_ip.txt` |
+| `麒麟优选-ip.yml` | 麒麟优选-ip | 每 6 小时的 47 分；手动 | `qilin.py` | `qilin_ip.txt` |
 
-定时已错开整点（07/17/27/37 分），避免 GitHub 调度高峰把任务丢弃。注意：`linglu_sub.yml` 提交时用的是强制推送（`git push --force`），改这个工作流时要小心，不要覆盖其它工作流刚提交的数据。
+定时已错开整点（07/17/27/37/47 分），避免 GitHub 调度高峰把任务丢弃。注意：`linglu_sub.yml` 提交时用的是强制推送（`git push --force`），改这个工作流时要小心，不要覆盖其它工作流刚提交的数据。
 
 `CNAME` 是 GitHub Pages 的自定义域名配置（`cf.80.l.cd`），删掉后 Pages 地址会失效。
 
