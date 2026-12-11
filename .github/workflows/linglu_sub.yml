@@ -3,7 +3,7 @@ on:
   push:
     branches: [ main, master ]
   schedule:
-    - cron: '0 */8 * * *'   # 每8小时
+    - cron: '27 */8 * * *'   # 每8小时
   workflow_dispatch:
 
 jobs:
