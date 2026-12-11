@@ -29,8 +29,8 @@ jobs:
         pip install requests urllib3
         
     - name: Run IP Test
-    env:
-    IPINFO_TOKEN: ${{ secrets.IPINFO_TOKEN }}
+      env:
+        IPINFO_TOKEN: ${{ secrets.IPINFO_TOKEN }}
       run: |
         python linglu.py
         
