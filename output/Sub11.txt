@@ -3,9 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://74a025dd-c287-4acf-a5fb-e573e10feef9@cdn-cloudflare455.korvexe.ir:2095?path=/&security=none&encryption=none&host=cdn-cloudflare455.korvexe.ir&type=httpupgrade#🇨🇦139760 | ⚡️Telegram = t.me/SOSkeyNET
-vless://74ed8b25-5ff1-40bf-bcd7-3db03be19f53@31.220.86.213:443?mode=auto&path=/&security=reality&encryption=none&pbk=VHidBoU58xA5kEh8pmXf0gQYzvz-KVH9-XAuM4TrMUs&host=status.play.google.com&fp=chrome&spx=/&type=xhttp&sni=status.play.google.com&sid=49bcf0de6392f0#@v2rayng3
-vless://7536801d-8b86-4063-8ea4-107350dcbfd5@157.180.94.33:8880?type=grpc&serviceName=@cephalon_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#🚸 Cephalon_ala-[16]
 vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=chrome&host=gateway.icloud.com&path=/&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#⚡11 | ⚡Telegram = t.me/ex_proxies
 vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=chrome&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#⚡05 | ⚡Telegram = t.me/ex_proxies
 vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=chrome&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#⚡07 | ⚡Telegram = t.me/ex_proxies
@@ -503,3 +500,6 @@ vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?flow=xtls-rprx-vi
 vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=liangyan.top&type=tcp#⚡09 | ⚡Telegram = t.me/ex_proxies
 vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=liangyan.top&type=tcp#⚡10 | ⚡Telegram = t.me/ex_proxies
 vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=liangyan.top&type=tcp#⚡11 | ⚡Telegram = t.me/ex_proxies
+vless://906be882-7f16-47c3-8702-59db2ada9688@2.26.82.237:443?encryption=none&fp=&pbk=VmBEjLUpiEnoNIaPNGDfVPIOzH_ktSDdsGGAvissxgI&security=reality&serviceName=grpc&sni=speed.cloudflare.com&type=grpc#🇳🇱139846 | ⚡️Telegram = t.me/SOSkeyNET
+vless://909c8a7c-a7d4-4e2a-b2ec-775f436ce229@193.124.94.101:443?security=reality&encryption=none&pbk=lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=promo-digital.wb.ru&sid=4e9b7a1c5f3d2e68#YFZ 645 @Outline_Vpn
+vless://90fc1519-720d-6e2e-55aa-b7fbb669fc27@104.16.4.103:443?path=/1715be03c9b073d0&security=tls&encryption=none&insecure=0&host=black-night-248c.samire.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=black-night-248c.samire.workers.dev#@V2rayNPVTConfig
