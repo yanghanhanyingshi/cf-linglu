@@ -2,34 +2,42 @@ name: vps789
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'vps789.py'
+      - '.github/workflows/vps789.yml'
   schedule:
-    - cron: '0 * * * *'
+    - cron: '7 * * * *'
 
 permissions:
   contents: write
 
+concurrency:
+  group: vps789
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: 检出代码
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: 设置 Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.9'
+          python-version: '3.12'
 
       - name: 安装环境
         run: |
           pip install playwright requests urllib3
-          playwright install chromium
-          playwright install-deps chromium
+          playwright install --with-deps chromium
 
       - name: 抓取并测速，生成文件
-        run: python vps789.py   # 运行重命名后的脚本
+        run: python vps789.py
 
       - name: 提交变更
         run: |
@@ -39,13 +47,18 @@ jobs:
           BEIJING_TIME=$(TZ=Asia/Shanghai date "+%m-%d %H:%M")
           echo "当前北京时间: $BEIJING_TIME"
 
+          mkdir -p /tmp/vps789-out
+          cp vps789.txt vps789-50.txt vps789-100.txt /tmp/vps789-out/
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/vps789-out/vps789.txt /tmp/vps789-out/vps789-50.txt /tmp/vps789-out/vps789-100.txt .
+
           git add vps789.txt vps789-50.txt vps789-100.txt
 
           if git diff --cached --quiet; then
             echo "所有文件内容无变化，跳过提交。"
           else
             git commit -m "vps789 update $BEIJING_TIME"
-            git pull --rebase origin main
             git push origin main
             echo "提交成功。"
           fi
