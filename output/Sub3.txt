@@ -3,6 +3,9 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#🇦🇱241172 | ⚡️Telegram = t.me/SOSkeyNET
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#🇷🇺RU-🚀@VPNine1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#@FarazV2ray
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#@V2raySaman
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#@proxy_online_net
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#vpnbaz
@@ -500,6 +503,3 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@FarazV2ray
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@MDvpnSEC 1️⃣2️⃣
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@MDvpnSEC ✅
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@MDvpnSEC 📍🇪🇺
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@Nexus_Panell چنل تلگرام
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@V2raySaman
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@V2raySamanbot
