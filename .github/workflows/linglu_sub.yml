@@ -6,6 +6,10 @@ on:
     - cron: '27 */8 * * *'   # 每8小时
   workflow_dispatch:
 
+concurrency:
+  group: linglu-sub
+  cancel-in-progress: false
+
 jobs:
   run-script:
     runs-on: ubuntu-latest
@@ -31,10 +35,19 @@ jobs:
           name: proxy-config-files
           path: output/
 
-      - name: 提交并强制推送更新到仓库
+      - name: 提交更新到仓库（同步后推送，防撞车）
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
           git add output/
-          git commit -m "Auto update proxy config files" || echo "无文件更新，跳过提交"
-          git push --force origin HEAD:main   # 强制覆盖远程 main 分支
+          if git diff --cached --quiet; then
+            echo "无文件更新，跳过提交"
+            exit 0
+          fi
+          git stash push -m ci-sync --keep-index
+          git fetch origin main
+          git reset --hard origin/main
+          git stash pop
+          git add output/
+          git diff --cached --quiet || git commit -m "Auto update proxy config files"
+          git push origin HEAD:main
