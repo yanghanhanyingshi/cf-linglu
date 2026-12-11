@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '37 */12 * * *'
 
+concurrency:
+  group: update-ip-list
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -27,5 +31,14 @@ jobs:
           git config --global user.email github-actions@github.com
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
           git add all.txt fastest100.txt fastest300.txt
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git stash push -m ci-sync --keep-index
+          git fetch origin main
+          git reset --hard origin/main
+          git stash pop
+          git add all.txt fastest100.txt fastest300.txt
           git diff --cached --quiet || git commit -m "update ip list"
-          git push origin HEAD
+          git push origin HEAD:main
