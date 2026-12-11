@@ -1,4 +1,7 @@
 name: 灵鹿IP
+concurrency:
+  group: linglu
+  cancel-in-progress: false
 
 on:
   schedule:
@@ -51,6 +54,11 @@ jobs:
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
+        git add linglu-01.txt linglu-02.txt linglu-03.txt linglu-04.txt linglu-05.txt Cache.json
+        git stash push -m "linglu results" --keep-index || true
+        git fetch origin main
+        git reset --hard origin/main
+        git stash pop || true
         git add linglu-01.txt linglu-02.txt linglu-03.txt linglu-04.txt linglu-05.txt Cache.json
         git diff --staged --quiet || git commit -m "Update IP results - $(date)"
         git push
