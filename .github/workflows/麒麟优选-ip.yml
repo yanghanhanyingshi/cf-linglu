@@ -3,7 +3,7 @@ name: 麒麟优选-ip
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '47 */6 * * *'
 
 permissions:
   contents: write
