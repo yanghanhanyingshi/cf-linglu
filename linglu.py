@@ -23,6 +23,9 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ===== 核心配置 =====
+# ipinfo 令牌从环境变量读取（GitHub Actions 密钥 IPINFO_TOKEN 注入），不要硬编码
+IPINFO_TOKEN = os.environ.get("IPINFO_TOKEN", "")
+
 CONFIG = {
     "ip_sources": [
         'https://ip.164746.xyz',
@@ -236,13 +239,14 @@ def get_ip_region(ip):
             return cached_data
     
     try:
-        resp = session.get(f'https://api.ipinfo.io/lite/{ip}?token=2cb674df499388', timeout=CONFIG["api_timeout"])
-        if resp.status_code == 200:
-            data = resp.json()
-            country_code = data.get('country_code', '').upper()
-            if country_code:
-                region_cache[ip] = {'region': country_code, 'timestamp': datetime.now().isoformat()}
-                return country_code
+        if IPINFO_TOKEN:
+            resp = session.get(f'https://api.ipinfo.io/lite/{ip}?token={IPINFO_TOKEN}', timeout=CONFIG["api_timeout"])
+            if resp.status_code == 200:
+                data = resp.json()
+                country_code = data.get('country_code', '').upper()
+                if country_code:
+                    region_cache[ip] = {'region': country_code, 'timestamp': datetime.now().isoformat()}
+                    return country_code
     except:
         pass
     
