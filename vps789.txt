@@ -261,6 +261,7 @@ cf.neko.cloudd.eu.org:443#☆灵鹿优选☆
 cdnjs.loli.net:443#☆灵鹿优选☆
 n8n.io:443#☆灵鹿优选☆
 www.maricopa.edu:443#☆灵鹿优选☆
+icook.hk:443#☆灵鹿优选☆
 zabc.net:443#☆灵鹿优选☆
 japan.com:443#☆灵鹿优选☆
 centerofthewest.org:443#☆灵鹿优选☆
@@ -605,7 +606,6 @@ kalin.eu.org:443#☆灵鹿优选☆
 cf.0sm.com:443#☆灵鹿优选☆
 www.botafogo.com.br:443#☆灵鹿优选☆
 xx.knit.bid:443#☆灵鹿优选☆
-icook.hk:443#☆灵鹿优选☆
 cdn.2020111.xyz:443#☆灵鹿优选☆
 xn--b6gac.eu.org:443#☆灵鹿优选☆
 test.cloudflare.182682.xyz:443#☆灵鹿优选☆
