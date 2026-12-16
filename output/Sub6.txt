@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://0a83252b-df4e-4a09-a054-45d5a1f731eb@am255.amin5646.ir:2082?type=xhttp&encryption=none&path=/telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY?ed=2560&host=am290.amin5646.ir&mode=auto&security=none#Telegram : @BinexTiFy 🇩🇪
-vless://0aa4c943-cb18-4c8c-80be-34424b93ee29@47.251.163.147:443?security=reality&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA&sid=d981ca1f40d41290#@filembad
 vless://0aa4c943-cb18-4c8c-80be-34424b93ee29@47.251.163.147:443?security=reality&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA&sid=d981ca1f40d41290#🔵@chillguy_vpn
 vless://0aa8a7cd-eb08-4fa6-a277-c9d95282d4e6@185.143.234.238:80?path=/pgcfws-r4&security=none&encryption=none&host=uu.caroptions.ir&type=ws#@NETMelliAnti
 vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@assets.onecloudtraining.com:443?encryption=none&type=xhttp&mode=stream-up&path=/static/v1/blob/SUBAhgozTk&extra={"xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConcurrency":0,"maxConnections":2}}&security=tls&fp=chrome&sni=assets.onecloudtraining.com&alpn=h2,http/1.1#⚡️  @Nap_v2ray 🇬🇧
@@ -503,3 +501,5 @@ vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&host=ov-france1.09vpn.com&type=ws#YFZ 756 @Outline_Vpn
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&type=ws#@NexGozar | 2
 vless://260f19e2-41c2-4f0c-870f-ab7e28e72ef6@ip.shakhle.ir:2083?path=/&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=ipv4.yasharteam.com&fp=chrome&type=ws&allowInsecure=0&sni=ipv4.yasharteam.com#@KAFING_2
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#@meliproxyy
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @BigSmoke_Config

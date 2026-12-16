@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://T@ELEGRAM-ID-conf0088@img.tworiverssoftware.com:4754?security=none&encryption=mlkem768x25519plus.native.0rtt.28b0YwgaNR1MV4PgMcwllYU38EjlMOqORqJWesum5Fo&type=grpc&serviceName=clvrone.com#🔰 @prrofile_purple (تلگرام)
-vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:4750?security=none&encryption=mlkem768x25519plus.native.0rtt.F16BDVVPNI0K_Af1I1LSSbMdxHP1rQdiaLeYu4SuxjM&host=freshcrawl.com&headerType=http&type=tcp# ما را در
 vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:4750?security=none&encryption=mlkem768x25519plus.native.0rtt.F16BDVVPNI0K_Af1I1LSSbMdxHP1rQdiaLeYu4SuxjM&host=freshcrawl.com&headerType=http&type=tcp# ما را در تلگرام به آدرس @pirozi_ArGaP دنبال کنید
 vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:4751?path=/&security=&encryption=mlkem768x25519plus.native.0rtt.pPZwjH1DxEV2Edie9BtFzJ970-pTlVXJE6xVATb6kQM&host=vivace.ma&type=ws#@V2rayNPVTConfig
 vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:4754?mode=gun&security=&encryption=mlkem768x25519plus.native.0rtt.28b0YwgaNR1MV4PgMcwllYU38EjlMOqORqJWesum5Fo&type=grpc&serviceName=clvrone.com#@V2rayNPVTConfig
@@ -503,3 +501,5 @@ vless://b710a6da-bcbe-474a-bdc7-9162ba483c4d@5.75.195.244:56539?security=&encryp
 vless://b710a6da-bcbe-474a-bdc7-9162ba483c4d@5.75.201.230:56539?security=&encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&headerType=http&type=tcp#@configprxy : چنل
 vless://b710a6da-bcbe-474a-bdc7-9162ba483c4d@5.75.201.28:56539?security=&encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&headerType=http&type=tcp#@configprxy
 vless://b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44@23.235.33.98:80?mode=auto&path=/fast&security=none&encryption=none&extra={"xPaddingBytes":"100-1000"}&host=tr-sgood-wopd-butnorwa-butter.global.ssl.fastly.net&type=xhttp#@NETMelliAnti
+vless://b7450b04-ffa9-43ea-b8f5-045ccd0bd79e@websaitiran.zorfel.ir:443?encryption=mlkem768x25519plus.native.0rtt.eI0EmSrzEsuxUeKjq6Bx5uL_B1fEPyDi73gYCMTixwo&type=xhttp&mode=auto&host=v2German8443as.global.ssl.fastly.net&path=/&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E#⚡️  @Nap_v2ray 🇩🇪
+vless://b7468085-a8cf-4ec2-86f2-5f4921748c2f@87.120.106.235:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com#All Operators @MaSTeRSeRVeR1

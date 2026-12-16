@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41# telegram @mtmvpn
-vless://3eaa7bb5-32b9-4974-9d0d-5741a00afb09@109.70.74.81:433?security=reality&encryption=none&pbk=OSGjZgIStwWeUHX8K_3u7UrA3L3Pw1WNaMj65hgh-Sg&headerType=none&fp=chrome&spx=/847013a6450a458&type=tcp&sni=www.speedtest.net&sid=64d966b7939a#⚡️ @cnetvpn 🇩🇪
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@138.16.179.59:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=tDZuEbMjpawqZP8c9PJFE8Khy2UAtqd1Ry6FBAT-mXU&sid=c93414695e171536&sni=rumicro358.grizpliz.am#🇳🇱10 | ⚡Telegram = t.me/ex_proxies
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@176.108.240.45:443?security=reality&type=tcp&sni=sbmicro226.grizpliz.am&fp=chrome&flow=xtls-rprx-vision&sid=2d2827cae1afe6fb&pbk=FH7eGHkZqQDyIlj7IZXUR9YWFPB6g9C-fr9OFxX4lxE#🇳🇱09 | ⚡Telegram = t.me/ex_proxies
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@85.198.109.127:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=ryFJOgKCq6_852RYj6hHrXQhnrM8oTAJcZdR-Dqx6AY&sid=32208694214f95e5&sni=rumicro324.grizpliz.am#🇳🇱18 | ⚡Telegram = t.me/ex_proxies
@@ -503,3 +501,5 @@ vless://4e96af02-a47b-4156-8281-ba977c6ba5c6@201.34.151.2:443?security=reality&e
 vless://4e96af02-a47b-4156-8281-ba977c6ba5c6@201.34.151.2:443?security=reality&encryption=none&pbk=xc3sNeKzCnglGYKtYD7pAex0uFFOA4UPjkzYvLUSE1E&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=spb3.stonebridge-static.com&sid=79406f9ed8480559#@meliproxyy
 vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@ao7ntq71fb04.dop72.com:8080?security=&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#🇩🇪 | 𝗚𝗘𝗥𝗠𝗔𝗡𝗬 | 𝗙𝗔𝗦𝗧 🚀
 vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@buds.samesung.tr:8080?security=&encryption=none&headerType=http&type=tcp#🇸🇪 | 𝗦𝗪𝗘𝗗𝗘𝗡 | 𝗙𝗔𝗦𝗧⚡️
+vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@laptop.samesung.tr:16400?security=&encryption=none&host=www.dynu.com&headerType=http&type=tcp#🇹🇷 | 𝗧𝗨𝗥𝗞𝗘𝗬 | 𝗙𝗔𝗦𝗧 🚀
+vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@nokia.samesung.tr:8080?security=&encryption=none&headerType=http&type=tcp#🇳🇱 | 𝗡𝗘𝗧𝗛𝗘𝗥𝗟𝗔𝗡𝗗𝗦 | 𝗦𝗢𝗦 🚨

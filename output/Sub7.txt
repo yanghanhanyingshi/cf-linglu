@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#@meliproxyy
-vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @BigSmoke_Config
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🔵@chillguy_vpn
 vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@hopev2ray🤍
 vless://26843758-24de-4f76-b5d0-624038e353c4@195.206.235.72:443?security=reality&type=tcp&packetEncoding=xudp&sni=71b840t.de7.h1clayd.click&fp=chrome&sid=e572b6579ea525d4&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE#[185271]
@@ -503,3 +501,5 @@ vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?flow=&type=tcp&headerType=http&host=play.googleapis.com&path=&security=none#🇹🇷@NOFILTERING2
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#@FarazV2ray
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#YFZ 700 @Outline_Vpn
+vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41# telegram @mtmvpn
+vless://3eaa7bb5-32b9-4974-9d0d-5741a00afb09@109.70.74.81:433?security=reality&encryption=none&pbk=OSGjZgIStwWeUHX8K_3u7UrA3L3Pw1WNaMj65hgh-Sg&headerType=none&fp=chrome&spx=/847013a6450a458&type=tcp&sni=www.speedtest.net&sid=64d966b7939a#⚡️ @cnetvpn 🇩🇪

@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://cd78f948-69a7-43e6-b1b3-fa09eba50d5d@leviko-fr7883.shopingggg.ir:443?encryption=none&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.tradingview.com&pbk=jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk&sid=3d6eb45b18abfd6a#[16970] - Telegram : @V2All
-vless://cd78f948-69a7-43e6-b1b3-fa09eba50d5d@leviko-fr7883.shopingggg.ir:443?encryption=none&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.tradingview.com&pbk=jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk&sid=3d6eb45b18abfd6a#[🇩🇪]t.me/ConfigsHub
 vless://cd820d60-a616-000f-9d1f-05a51cf84e8f@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com//?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/&headerType=http&type=tcp#YFZ QQQ @Outline_Vpn
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?encryption=none&fp=&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#@VPsave
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?encryption=none&fp=&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#🇮🇱244377 | ⚡️Telegram = t.me/SOSkeyNET
@@ -503,3 +501,5 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.197.103:22223?encryption=non
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.197.103:22224?encryption=none&security=none&type=tcp#🇬🇧244311 | ⚡️Telegram = t.me/SOSkeyNET
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.197.103:22224?encryption=none&security=none&type=tcp#🇬🇧GB-🚀@VPNine1
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.178.162.147:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.99.202:22222?encryption=none&security=none&type=tcp#@sora1co
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.99.202:22223?encryption=none&security=none&type=tcp#@sora1co
