@@ -95,7 +95,7 @@ tajikistan.mfa.gov.ua:443#☆灵鹿优选☆
 www.jp.pima.gov:443#☆灵鹿优选☆
 yg6.ygkkk.dpdns.org:443#☆灵鹿优选☆
 cf-cname.xingpingcn.top:443#☆灵鹿优选☆
-cf.877771.xyz:443#☆灵鹿优选☆
+openai.com:443#☆灵鹿优选☆
 spring.io:443#☆灵鹿优选☆
 www.bis.gov:443#☆灵鹿优选☆
 jobsdb.com:443#☆灵鹿优选☆
@@ -106,19 +106,18 @@ fw8je9.cf.3666888.xyz:443#☆灵鹿优选☆
 yg11.ygkkk.dpdns.org:443#☆灵鹿优选☆
 www.akasantech.com:443#☆灵鹿优选☆
 funko.com:443#☆灵鹿优选☆
+www.zendesk.com:443#☆灵鹿优选☆
 cdn1.jwcmdr.top:443#☆灵鹿优选☆
 midjourney.com:443#☆灵鹿优选☆
 cf.107211.xyz:443#☆灵鹿优选☆
-www.zendesk.com:443#☆灵鹿优选☆
+cf.877771.xyz:443#☆灵鹿优选☆
 cloudflare-ip.mofashi.ltd:443#☆灵鹿优选☆
 ct.090227.xyz:443#☆灵鹿优选☆
-openai.com:443#☆灵鹿优选☆
 www.mc.js.cool:443#☆灵鹿优选☆
 www.leics.police.uk:443#☆灵鹿优选☆
 cdn.cf.3666888.xyz:443#☆灵鹿优选☆
 eteaf.cf.3666888.xyz:443#☆灵鹿优选☆
 wppaunz.com:443#☆灵鹿优选☆
-www.hdmoli.com:443#☆灵鹿优选☆
 www.gov.il:443#☆灵鹿优选☆
 prizepicks.com:443#☆灵鹿优选☆
 www.udacity.com:443#☆灵鹿优选☆
@@ -134,6 +133,7 @@ cf.v8.longsays.com:443#☆灵鹿优选☆
 sanwang.cf.3666888.xyz:443#☆灵鹿优选☆
 adnjv.cf.3666888.xyz:443#☆灵鹿优选☆
 www.galgamex.net:443#☆灵鹿优选☆
+www.hdmoli.com:443#☆灵鹿优选☆
 www.sloomb.com:443#☆灵鹿优选☆
 cloudflare.com:443#☆灵鹿优选☆
 yfvsdf.cf.3666888.xyz:443#☆灵鹿优选☆
@@ -232,7 +232,6 @@ www.apnic.net:443#☆灵鹿优选☆
 www.trumpgolf.com:443#☆灵鹿优选☆
 alternativeto.net:443#☆灵鹿优选☆
 rargb.to:443#☆灵鹿优选☆
-my.vultr.com:443#☆灵鹿优选☆
 n8n.io:443#☆灵鹿优选☆
 cf.090227.xyz:443#☆灵鹿优选☆
 nist.gov:443#☆灵鹿优选☆
@@ -241,6 +240,7 @@ singapore.com:443#☆灵鹿优选☆
 gitlab.com:443#☆灵鹿优选☆
 encryptedsni.com:443#☆灵鹿优选☆
 store.epicgames.com:443#☆灵鹿优选☆
+www.applevis.com:443#☆灵鹿优选☆
 dexari.com:443#☆灵鹿优选☆
 stonexbullion.com:443#☆灵鹿优选☆
 jp.cf.3666888.xyz:443#☆灵鹿优选☆
@@ -248,8 +248,8 @@ challenges.cloudflare.com:443#☆灵鹿优选☆
 yg1.ygkkk.dpdns.org:443#☆灵鹿优选☆
 yd.hhhhh.eu.org:443#☆灵鹿优选☆
 i.pixiv.nl:443#☆灵鹿优选☆
+my.vultr.com:443#☆灵鹿优选☆
 blog.cloudflare.com:443#☆灵鹿优选☆
-db-ip.com:443#☆灵鹿优选☆
 opencode.ai:443#☆灵鹿优选☆
 ping.pe:443#☆灵鹿优选☆
 hashi.sbs:443#☆灵鹿优选☆
@@ -259,10 +259,10 @@ networksolutions.com:443#☆灵鹿优选☆
 mogas.com:443#☆灵鹿优选☆
 xx.knit.bid:443#☆灵鹿优选☆
 carpt.net:443#☆灵鹿优选☆
+yg4.ygkkk.dpdns.org:443#☆灵鹿优选☆
 mox.moxing.lol:443#☆灵鹿优选☆
 www.6i5.com:443#☆灵鹿优选☆
 store.ubisoft.com:443#☆灵鹿优选☆
-cf1.v8.longsays.com:443#☆灵鹿优选☆
 trump.com:443#☆灵鹿优选☆
 www.chess.com:443#☆灵鹿优选☆
 registry.yarnpkg.com:443#☆灵鹿优选☆
@@ -278,8 +278,10 @@ qoj.ac:443#☆灵鹿优选☆
 youxuan.cf.3666888.xyz:443#☆灵鹿优选☆
 hk.cf.3666888.xyz:443#☆灵鹿优选☆
 hfqek.cf.3666888.xyz:443#☆灵鹿优选☆
-yg4.ygkkk.dpdns.org:443#☆灵鹿优选☆
+yg2.ygkkk.dpdns.org:443#☆灵鹿优选☆
+cf1.v8.longsays.com:443#☆灵鹿优选☆
 www.trump.com:443#☆灵鹿优选☆
+oxylabs.io:443#☆灵鹿优选☆
 salaryexpert.com:443#☆灵鹿优选☆
 coke.cf.3666888.xyz:443#☆灵鹿优选☆
 cf.vvhan.com:443#☆灵鹿优选☆
@@ -288,6 +290,7 @@ appstorrent.ru:443#☆灵鹿优选☆
 worldvectorlogo.com:443#☆灵鹿优选☆
 static.elfsight.com:443#☆灵鹿优选☆
 www.transgenderdor.org:443#☆灵鹿优选☆
+db-ip.com:443#☆灵鹿优选☆
 curseforge.com:443#☆灵鹿优选☆
 warframe.market:443#☆灵鹿优选☆
 iphey.com:443#☆灵鹿优选☆
@@ -300,8 +303,6 @@ www.canadatype.com:443#☆灵鹿优选☆
 www.doiting.com:443#☆灵鹿优选☆
 easylist.to:443#☆灵鹿优选☆
 crinacle.com:443#☆灵鹿优选☆
-yg2.ygkkk.dpdns.org:443#☆灵鹿优选☆
-oxylabs.io:443#☆灵鹿优选☆
 yong.m123.org:443#☆灵鹿优选☆
 registry.npmjs.org:443#☆灵鹿优选☆
 a.pub.network:443#☆灵鹿优选☆
@@ -335,10 +336,8 @@ nodeloc.cc:443#☆灵鹿优选☆
 i.pages.dev:443#☆灵鹿优选☆
 ncc.gov.ng:443#☆灵鹿优选☆
 redis.io:443#☆灵鹿优选☆
-cn.vuejs.org:443#☆灵鹿优选☆
 journeys.com:443#☆灵鹿优选☆
 centerofthewest.org:443#☆灵鹿优选☆
-www.applevis.com:443#☆灵鹿优选☆
 hsl.upstate.edu:443#☆灵鹿优选☆
 emos.best:443#☆灵鹿优选☆
 yg7.ygkkk.dpdns.org:443#☆灵鹿优选☆
@@ -347,6 +346,7 @@ brandstudio.com:443#☆灵鹿优选☆
 i.111666.best:443#☆灵鹿优选☆
 cdnjs.com:443#☆灵鹿优选☆
 zabc.net:443#☆灵鹿优选☆
+cn.vuejs.org:443#☆灵鹿优选☆
 sunkist.com:443#☆灵鹿优选☆
 servo.org:443#☆灵鹿优选☆
 uptimerobot.com:443#☆灵鹿优选☆
@@ -429,8 +429,6 @@ cdn.667891.xyz:443#☆灵鹿优选☆
 cf.yfjc.sbs:443#☆灵鹿优选☆
 img.856518.xyz:443#☆灵鹿优选☆
 kick.com:443#☆灵鹿优选☆
-infinitemac.org:443#☆灵鹿优选☆
-cf.neko.cloudflaree.eu.org:443#☆灵鹿优选☆
 neko.cloudd.eu.org:443#☆灵鹿优选☆
 mail.zrf.me:443#☆灵鹿优选☆
 cdn.ctn32.us.kg:443#☆灵鹿优选☆
@@ -463,7 +461,6 @@ cmcc.cf.107211.xyz:443#☆灵鹿优选☆
 cf.columbia.ccwu.cc:443#☆灵鹿优选☆
 www.booki.top:443#☆灵鹿优选☆
 zero-trust-client.cloudflareclient.com:443#☆灵鹿优选☆
-skk.moe:443#☆灵鹿优选☆
 img.imgdd.com:443#☆灵鹿优选☆
 iili.io:443#☆灵鹿优选☆
 www.visa.com:443#☆灵鹿优选☆
@@ -474,6 +471,7 @@ helium.computer:443#☆灵鹿优选☆
 www.trumpstruth.org:443#☆灵鹿优选☆
 lt.zhuqq.qzz.io:443#☆灵鹿优选☆
 cf.neko.cloudd.eu.org:443#☆灵鹿优选☆
+cf.neko.cloudflaree.eu.org:443#☆灵鹿优选☆
 www.proxyrarbg.to:443#☆灵鹿优选☆
 wsrv.nl:443#☆灵鹿优选☆
 shields.io:443#☆灵鹿优选☆
@@ -487,8 +485,10 @@ totoro.im:443#☆灵鹿优选☆
 dns.163189.xyz:443#☆灵鹿优选☆
 jojolsj.jojojing.top:443#☆灵鹿优选☆
 mrmacintosh.com:443#☆灵鹿优选☆
+infinitemac.org:443#☆灵鹿优选☆
 app.rebase.tv:443#☆灵鹿优选☆
 royalroad.com:443#☆灵鹿优选☆
+skk.moe:443#☆灵鹿优选☆
 moegirl.icu:443#☆灵鹿优选☆
 icook.hk:443#☆灵鹿优选☆
 aandd.co.jp:443#☆灵鹿优选☆
