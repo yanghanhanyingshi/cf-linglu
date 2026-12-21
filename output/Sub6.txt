@@ -3,11 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#Channel:@v2rayng3
-vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&host=wccfu-ru-79dc.my-fade.cloud&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#YFZ 699 @Outline_Vpn
-vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=akzvjfpucditncujua.fcloudservices.site#@appsooner کانال تلگرام 🕊️
-vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?alpn=http/1.1&encryption=none&fp=chrome&host=fade.api.14887277.xyz&path=/session-ws&security=tls&sni=bioton-trade.ru&type=ws#@V2ray_confiig
-vless://0014494c-3294-4800-88cd-7a7d9ff7fb9a@167.233.183.188:443?flow=&type=tcp&headerType=none&security=tls&sni=static.108.112.28.2.clients.your-server.de&alpn=http/1.1,h2&fp=chrome#@NOFILTERING2
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?path=/vl/uS3nCneDSYbdF04CAp?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=f2AU50vwMiGE9OFTDa.NEtiZO14.WORkERs.DEv#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=/vl/e0BN8sjMhlKHJo6UNGRwuI3kOb1I?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@pishdad.org:8080?path=/&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#@VpnCostumer+|+بیا+تو+وصل+باش+💙
@@ -503,3 +498,8 @@ vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality
 vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality&encryption=none&pbk=R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.kps-l1.com&sid=abcd1234#@meliproxyy
 vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality&encryption=none&pbk=R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.kps-l1.com&sid=abcd1234#MTMVPN-284
 vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality&encryption=none&pbk=R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.kps-l1.com&sid=abcd1234#@ConfigV2RayNG
+vless://212fe317-771e-458e-af13-7dd2ef11c1d8@ru.datanode-internal.net:443?security=reality&encryption=none&pbk=r6lN34m1nN-xQZ458j5NPD5xJ3_QBF2bGzY4KJEo4ic&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=openwrt.lan&sid=abbcd128#@Tarkshodeh 🇮🇴
+vless://214bf4c5-045a-4ddb-944b-e2eef9b33338@104.21.8.201:2096?path=/9hf8a67dhf&security=tls&encryption=none&insecure=0&host=cdn-fr.skyvora.app&fp=chrome&type=ws&allowInsecure=0&sni=cdn-fr.skyvora.app#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+vless://219762a7-b918-4e2b-8a3d-d309ef98bb61@45.195.111.108:443?security=reality&encryption=none&pbk=7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=f4b4a6365558ea2e#@confiig_hub
+vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:2053?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#@confing_v2rayy کانفینگ بیشتر در چنل 👈
+vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:8181?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#@confing_v2rayy کانفینگ بیشتر در چنل 👈
